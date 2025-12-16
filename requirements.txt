@@ -1,0 +1,18 @@
+# Environment & config
+python-dotenv
+
+# UI (frontend / demo apps)
+streamlit
+
+# Backend API
+fastapi
+uvicorn[standard]
+
+# LangChain core stack
+langchain
+langchain-core
+langchain-groq
+
+# Common dependencies
+pydantic
+requests
